@@ -1,0 +1,26 @@
+.navbar__container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px var(--gutter);
+}
+
+.navbar__logo {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.navbar__menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  list-style: none;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.navbar__menu a:hover {
+  color: var(--text);
+}
